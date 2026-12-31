@@ -1,0 +1,3 @@
+variant,epochs,seed,params,ap50,precision,recall,f1,center_hit_f1,count_mae,t4_fp32_latency_ms,t4_fp16_latency_ms
+std,2,0,2922757,0.038,0.091,0.199,0.125,0.336,4.968,9.24,3.57
+mrc,2,0,2918661,0.087,0.122,0.288,0.172,0.460,3.755,9.19,3.95

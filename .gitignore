@@ -1,0 +1,30 @@
+# Data, archives, and model checkpoints
+dataset_1.zip
+*.zip
+data/
+dataset/
+datasets/
+ds1/
+annotations/
+images/
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Generated notebook outputs
+fig_*.png
+ftd_results.json
+ftd_final_results.json
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Local development and credentials
+.venv/
+venv/
+.env
+.env.*
+.vscode/
+.DS_Store
+Thumbs.db

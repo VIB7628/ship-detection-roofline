@@ -1,0 +1,6 @@
+# Core imports; use the GPU-compatible PyTorch/torchvision pair in Colab.
+numpy
+Pillow
+matplotlib
+torch
+torchvision
